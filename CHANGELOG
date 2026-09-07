@@ -1,0 +1,5 @@
+ecp5496boards (1.0) trixie; urgency=medium
+
+  * Initial placeholder in the 96boards formfactor with operational orangecrab
+
+ -- Vladimir Vassilev <vladimir@lightside-instruments.com>  Tue, 08 Sep 2026 00:53:25 +0200

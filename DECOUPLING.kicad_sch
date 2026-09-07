@@ -1688,15 +1688,19 @@
 			)
 		)
 		(pin "2"
-			(uuid "61ff759a-6702-480d-b5d9-31ff9016e002")
+			(uuid "6bee8f64-7d46-42ee-904c-434651643141")
 		)
 		(pin "1"
-			(uuid "5eb20e7b-510b-4382-a232-b3540a345d5a")
+			(uuid "1f8f6f93-5663-4b8d-b5ea-f736fd2d87a8")
 		)
 		(instances
 			(project "OrangeCrab"
 				(path "/a8599e39-5ed9-4c4e-bc6d-5278922ba9b6/00000000-0000-0000-0000-00005d35d1f5"
 					(reference "C48")
+					(unit 1)
+				)
+				(path "/a8599e39-5ed9-4c4e-bc6d-5278922ba9b6/fd64e914-1e3a-41b6-9e8a-7e966a0a94a4"
+					(reference "C38")
 					(unit 1)
 				)
 			)
@@ -1755,12 +1759,16 @@
 			)
 		)
 		(pin "1"
-			(uuid "c9e8ad2b-7f54-4a8a-b11c-3f0a711e4496")
+			(uuid "ad8e4b68-5503-48cd-b731-5c0d0063020d")
 		)
 		(instances
 			(project "OrangeCrab"
 				(path "/a8599e39-5ed9-4c4e-bc6d-5278922ba9b6/00000000-0000-0000-0000-00005d35d1f5"
 					(reference "#PWR?")
+					(unit 1)
+				)
+				(path "/a8599e39-5ed9-4c4e-bc6d-5278922ba9b6/fd64e914-1e3a-41b6-9e8a-7e966a0a94a4"
+					(reference "#PWR01")
 					(unit 1)
 				)
 			)
@@ -1856,15 +1864,19 @@
 			)
 		)
 		(pin "1"
-			(uuid "a674d805-ea79-43cf-91ea-bdb9e3619a15")
+			(uuid "d0e8ae2a-617e-43a3-bcdc-9a011206d418")
 		)
 		(pin "2"
-			(uuid "487cf573-790f-4356-880f-94feedf5e7d7")
+			(uuid "b4bf242a-f3c0-496c-b0fa-10abd522cf0e")
 		)
 		(instances
 			(project "OrangeCrab"
 				(path "/a8599e39-5ed9-4c4e-bc6d-5278922ba9b6/00000000-0000-0000-0000-00005d35d1f5"
 					(reference "C50")
+					(unit 1)
+				)
+				(path "/a8599e39-5ed9-4c4e-bc6d-5278922ba9b6/fd64e914-1e3a-41b6-9e8a-7e966a0a94a4"
+					(reference "C40")
 					(unit 1)
 				)
 			)
@@ -1960,15 +1972,19 @@
 			)
 		)
 		(pin "1"
-			(uuid "b33feb73-1ee5-41e1-8fdf-d895308451c0")
+			(uuid "46a7d8da-9ea6-4bf4-9cd2-04f0c9c3d92a")
 		)
 		(pin "2"
-			(uuid "22107527-3a3d-4c2e-a052-ea1865a7f3dc")
+			(uuid "b826a4e2-5469-4282-a35c-b58ddfeb8cf5")
 		)
 		(instances
 			(project "OrangeCrab"
 				(path "/a8599e39-5ed9-4c4e-bc6d-5278922ba9b6/00000000-0000-0000-0000-00005d35d1f5"
 					(reference "C52")
+					(unit 1)
+				)
+				(path "/a8599e39-5ed9-4c4e-bc6d-5278922ba9b6/fd64e914-1e3a-41b6-9e8a-7e966a0a94a4"
+					(reference "C42")
 					(unit 1)
 				)
 			)
@@ -2027,12 +2043,16 @@
 			)
 		)
 		(pin "1"
-			(uuid "776e1f40-2e35-4ec5-a6a6-e664832b82c6")
+			(uuid "770bd770-e24b-48f5-b931-4d60cd788ff7")
 		)
 		(instances
 			(project "OrangeCrab"
 				(path "/a8599e39-5ed9-4c4e-bc6d-5278922ba9b6/00000000-0000-0000-0000-00005d35d1f5"
 					(reference "#PWR?")
+					(unit 1)
+				)
+				(path "/a8599e39-5ed9-4c4e-bc6d-5278922ba9b6/fd64e914-1e3a-41b6-9e8a-7e966a0a94a4"
+					(reference "#PWR03")
 					(unit 1)
 				)
 			)
@@ -2128,15 +2148,19 @@
 			)
 		)
 		(pin "1"
-			(uuid "ba3dba11-4109-4296-b068-e290c875a68b")
+			(uuid "fbd91349-47ae-4c0e-8bcd-5a2f3e96a8f4")
 		)
 		(pin "2"
-			(uuid "1213d077-3498-475b-a707-1c8a9f1c1bea")
+			(uuid "7df3b843-3abb-422c-857f-2124186e5d69")
 		)
 		(instances
 			(project "OrangeCrab"
 				(path "/a8599e39-5ed9-4c4e-bc6d-5278922ba9b6/00000000-0000-0000-0000-00005d35d1f5"
 					(reference "C54")
+					(unit 1)
+				)
+				(path "/a8599e39-5ed9-4c4e-bc6d-5278922ba9b6/fd64e914-1e3a-41b6-9e8a-7e966a0a94a4"
+					(reference "C44")
 					(unit 1)
 				)
 			)
@@ -2232,15 +2256,19 @@
 			)
 		)
 		(pin "1"
-			(uuid "c722969f-40a7-4ea5-81dc-cf61bc9173f4")
+			(uuid "494f1356-0c07-4fb9-9e8c-d6a46579e534")
 		)
 		(pin "2"
-			(uuid "18c138ef-60ba-4d66-934b-79d0df701692")
+			(uuid "3c54df5f-bc30-48d7-94dd-3285116f81d7")
 		)
 		(instances
 			(project "OrangeCrab"
 				(path "/a8599e39-5ed9-4c4e-bc6d-5278922ba9b6/00000000-0000-0000-0000-00005d35d1f5"
 					(reference "C56")
+					(unit 1)
+				)
+				(path "/a8599e39-5ed9-4c4e-bc6d-5278922ba9b6/fd64e914-1e3a-41b6-9e8a-7e966a0a94a4"
+					(reference "C72")
 					(unit 1)
 				)
 			)
@@ -2299,12 +2327,16 @@
 			)
 		)
 		(pin "1"
-			(uuid "2b906a28-552f-4ac5-879e-697c67f85f02")
+			(uuid "bc38cef9-2fd4-4205-82de-163e2334a7b6")
 		)
 		(instances
 			(project "OrangeCrab"
 				(path "/a8599e39-5ed9-4c4e-bc6d-5278922ba9b6/00000000-0000-0000-0000-00005d35d1f5"
 					(reference "#PWR?")
+					(unit 1)
+				)
+				(path "/a8599e39-5ed9-4c4e-bc6d-5278922ba9b6/fd64e914-1e3a-41b6-9e8a-7e966a0a94a4"
+					(reference "#PWR05")
 					(unit 1)
 				)
 			)
@@ -2400,15 +2432,19 @@
 			)
 		)
 		(pin "1"
-			(uuid "13b1fb4a-c611-46e9-932b-28a238256f6a")
+			(uuid "ded6de67-427b-4f24-9f3d-11fbed16aa26")
 		)
 		(pin "2"
-			(uuid "a90e12ca-8406-45b5-afd9-f5e36363fbe9")
+			(uuid "2f41e915-4401-4104-b5e9-f477fae9ff6a")
 		)
 		(instances
 			(project "OrangeCrab"
 				(path "/a8599e39-5ed9-4c4e-bc6d-5278922ba9b6/00000000-0000-0000-0000-00005d35d1f5"
 					(reference "C57")
+					(unit 1)
+				)
+				(path "/a8599e39-5ed9-4c4e-bc6d-5278922ba9b6/fd64e914-1e3a-41b6-9e8a-7e966a0a94a4"
+					(reference "C73")
 					(unit 1)
 				)
 			)
@@ -2504,15 +2540,19 @@
 			)
 		)
 		(pin "1"
-			(uuid "5b544d35-5678-4175-8ad1-aa0471181e37")
+			(uuid "5f9d6676-7236-4b20-8f74-2ecd91b6a6c4")
 		)
 		(pin "2"
-			(uuid "839d210c-58d6-48d1-a5a9-56f67574312a")
+			(uuid "4f1aec89-b4f7-4415-8626-e53c0035b0ab")
 		)
 		(instances
 			(project "OrangeCrab"
 				(path "/a8599e39-5ed9-4c4e-bc6d-5278922ba9b6/00000000-0000-0000-0000-00005d35d1f5"
 					(reference "C58")
+					(unit 1)
+				)
+				(path "/a8599e39-5ed9-4c4e-bc6d-5278922ba9b6/fd64e914-1e3a-41b6-9e8a-7e966a0a94a4"
+					(reference "C78")
 					(unit 1)
 				)
 			)
@@ -2571,12 +2611,16 @@
 			)
 		)
 		(pin "1"
-			(uuid "a3391728-1cab-4275-9849-543e02644b07")
+			(uuid "5ac48487-c559-47dc-8f3e-6d2b4f589932")
 		)
 		(instances
 			(project "OrangeCrab"
 				(path "/a8599e39-5ed9-4c4e-bc6d-5278922ba9b6/00000000-0000-0000-0000-00005d35d1f5"
 					(reference "#PWR?")
+					(unit 1)
+				)
+				(path "/a8599e39-5ed9-4c4e-bc6d-5278922ba9b6/fd64e914-1e3a-41b6-9e8a-7e966a0a94a4"
+					(reference "#PWR06")
 					(unit 1)
 				)
 			)
@@ -2672,15 +2716,19 @@
 			)
 		)
 		(pin "1"
-			(uuid "a2f7a57b-3923-4885-93ae-8cf1b2b1182b")
+			(uuid "c8631e3c-7386-4aa0-b74c-7a99388bfb90")
 		)
 		(pin "2"
-			(uuid "6bae471c-1f58-4105-9ead-8dadbe143f27")
+			(uuid "5de037cb-0971-4a83-bf36-6698e47fde15")
 		)
 		(instances
 			(project "OrangeCrab"
 				(path "/a8599e39-5ed9-4c4e-bc6d-5278922ba9b6/00000000-0000-0000-0000-00005d35d1f5"
 					(reference "C59")
+					(unit 1)
+				)
+				(path "/a8599e39-5ed9-4c4e-bc6d-5278922ba9b6/fd64e914-1e3a-41b6-9e8a-7e966a0a94a4"
+					(reference "C81")
 					(unit 1)
 				)
 			)
@@ -2776,15 +2824,19 @@
 			)
 		)
 		(pin "1"
-			(uuid "1523f8bf-fb3f-40d1-8e94-dd226797cf0e")
+			(uuid "07d56c41-9431-47f9-b12b-5cd0b000d50b")
 		)
 		(pin "2"
-			(uuid "fc88f849-5009-4d75-9fdd-ff3342c8c9ff")
+			(uuid "18fece28-476f-4671-be37-dfd5a737246e")
 		)
 		(instances
 			(project "OrangeCrab"
 				(path "/a8599e39-5ed9-4c4e-bc6d-5278922ba9b6/00000000-0000-0000-0000-00005d35d1f5"
 					(reference "C60")
+					(unit 1)
+				)
+				(path "/a8599e39-5ed9-4c4e-bc6d-5278922ba9b6/fd64e914-1e3a-41b6-9e8a-7e966a0a94a4"
+					(reference "C84")
 					(unit 1)
 				)
 			)
@@ -2843,12 +2895,16 @@
 			)
 		)
 		(pin "1"
-			(uuid "8a95291f-fa3c-4920-8d82-86c43c94f791")
+			(uuid "a65949f5-c91e-440c-a591-ca6db104a25e")
 		)
 		(instances
 			(project "OrangeCrab"
 				(path "/a8599e39-5ed9-4c4e-bc6d-5278922ba9b6/00000000-0000-0000-0000-00005d35d1f5"
 					(reference "#PWR?")
+					(unit 1)
+				)
+				(path "/a8599e39-5ed9-4c4e-bc6d-5278922ba9b6/fd64e914-1e3a-41b6-9e8a-7e966a0a94a4"
+					(reference "#PWR09")
 					(unit 1)
 				)
 			)
@@ -2944,15 +3000,19 @@
 			)
 		)
 		(pin "1"
-			(uuid "eb85068d-adb3-46f3-92b2-7e4e1d70e2c7")
+			(uuid "8bebee99-b928-4a1a-896f-ed6228ab627d")
 		)
 		(pin "2"
-			(uuid "644c36da-9415-4278-9a13-7209bfed391b")
+			(uuid "42bc202c-d8f3-46c5-b7c5-3115224214cf")
 		)
 		(instances
 			(project "OrangeCrab"
 				(path "/a8599e39-5ed9-4c4e-bc6d-5278922ba9b6/00000000-0000-0000-0000-00005d35d1f5"
 					(reference "C61")
+					(unit 1)
+				)
+				(path "/a8599e39-5ed9-4c4e-bc6d-5278922ba9b6/fd64e914-1e3a-41b6-9e8a-7e966a0a94a4"
+					(reference "C87")
 					(unit 1)
 				)
 			)
@@ -3048,15 +3108,19 @@
 			)
 		)
 		(pin "1"
-			(uuid "5a1863d8-3e0a-431f-bca9-ced08f1af321")
+			(uuid "871785c8-09a6-41db-bde1-7b9f78477135")
 		)
 		(pin "2"
-			(uuid "5ae0c2ab-50fe-47c1-b5e9-5dc17f16a988")
+			(uuid "b75524a4-0921-4762-a0f9-62de5cd898a8")
 		)
 		(instances
 			(project "OrangeCrab"
 				(path "/a8599e39-5ed9-4c4e-bc6d-5278922ba9b6/00000000-0000-0000-0000-00005d35d1f5"
 					(reference "C49")
+					(unit 1)
+				)
+				(path "/a8599e39-5ed9-4c4e-bc6d-5278922ba9b6/fd64e914-1e3a-41b6-9e8a-7e966a0a94a4"
+					(reference "C39")
 					(unit 1)
 				)
 			)
@@ -3115,12 +3179,16 @@
 			)
 		)
 		(pin "1"
-			(uuid "98fc3563-17da-47ae-9ba9-88008fbc818a")
+			(uuid "191229d3-9efc-4f87-9fd2-3e47eddcd4d5")
 		)
 		(instances
 			(project "OrangeCrab"
 				(path "/a8599e39-5ed9-4c4e-bc6d-5278922ba9b6/00000000-0000-0000-0000-00005d35d1f5"
 					(reference "#PWR?")
+					(unit 1)
+				)
+				(path "/a8599e39-5ed9-4c4e-bc6d-5278922ba9b6/fd64e914-1e3a-41b6-9e8a-7e966a0a94a4"
+					(reference "#PWR02")
 					(unit 1)
 				)
 			)
@@ -3216,15 +3284,19 @@
 			)
 		)
 		(pin "1"
-			(uuid "5366a177-04f9-472a-90a3-79f5e9807ae8")
+			(uuid "bfc3a456-4ccb-4c61-b410-580cae3f863d")
 		)
 		(pin "2"
-			(uuid "6a29d601-da9b-425b-b628-94e01ccbe4c0")
+			(uuid "cd0484d8-4c8c-47d5-bcef-66e01733e139")
 		)
 		(instances
 			(project "OrangeCrab"
 				(path "/a8599e39-5ed9-4c4e-bc6d-5278922ba9b6/00000000-0000-0000-0000-00005d35d1f5"
 					(reference "C51")
+					(unit 1)
+				)
+				(path "/a8599e39-5ed9-4c4e-bc6d-5278922ba9b6/fd64e914-1e3a-41b6-9e8a-7e966a0a94a4"
+					(reference "C41")
 					(unit 1)
 				)
 			)
@@ -3320,15 +3392,19 @@
 			)
 		)
 		(pin "1"
-			(uuid "851026c7-17d6-4b8c-8db0-eda9b4370bb8")
+			(uuid "d2d473d3-f756-4734-8ac6-ffe0002868f5")
 		)
 		(pin "2"
-			(uuid "7dcf2d88-1561-41e6-9418-915135b8dedd")
+			(uuid "93c30df1-4269-4197-bba7-5ecc9377fc47")
 		)
 		(instances
 			(project "OrangeCrab"
 				(path "/a8599e39-5ed9-4c4e-bc6d-5278922ba9b6/00000000-0000-0000-0000-00005d35d1f5"
 					(reference "C53")
+					(unit 1)
+				)
+				(path "/a8599e39-5ed9-4c4e-bc6d-5278922ba9b6/fd64e914-1e3a-41b6-9e8a-7e966a0a94a4"
+					(reference "C43")
 					(unit 1)
 				)
 			)
@@ -3387,12 +3463,16 @@
 			)
 		)
 		(pin "1"
-			(uuid "cc2de324-3b76-418d-98ce-0fbc9d6bbf15")
+			(uuid "3ff2847c-1bb3-47a8-9866-ed7e5c1b471f")
 		)
 		(instances
 			(project "OrangeCrab"
 				(path "/a8599e39-5ed9-4c4e-bc6d-5278922ba9b6/00000000-0000-0000-0000-00005d35d1f5"
 					(reference "#PWR?")
+					(unit 1)
+				)
+				(path "/a8599e39-5ed9-4c4e-bc6d-5278922ba9b6/fd64e914-1e3a-41b6-9e8a-7e966a0a94a4"
+					(reference "#PWR04")
 					(unit 1)
 				)
 			)
@@ -3488,15 +3568,19 @@
 			)
 		)
 		(pin "1"
-			(uuid "0ee40c4f-65b2-407b-820f-8e6344c1f5fe")
+			(uuid "2e74fa88-fa41-4153-903b-a30273ecc084")
 		)
 		(pin "2"
-			(uuid "5ad8d7fd-7f82-46fe-80a5-f842fdd82e80")
+			(uuid "8eedf6d6-a8bc-4800-b2ba-12c141f27c3c")
 		)
 		(instances
 			(project "OrangeCrab"
 				(path "/a8599e39-5ed9-4c4e-bc6d-5278922ba9b6/00000000-0000-0000-0000-00005d35d1f5"
 					(reference "C55")
+					(unit 1)
+				)
+				(path "/a8599e39-5ed9-4c4e-bc6d-5278922ba9b6/fd64e914-1e3a-41b6-9e8a-7e966a0a94a4"
+					(reference "C45")
 					(unit 1)
 				)
 			)
@@ -3592,15 +3676,19 @@
 			)
 		)
 		(pin "1"
-			(uuid "758820d6-451f-4136-b576-b61ea33d3742")
+			(uuid "3f3dc919-3cc0-475d-b6f1-75aaccb99c2e")
 		)
 		(pin "2"
-			(uuid "fd7ee9c2-9433-42e3-97a5-e6f84369bf18")
+			(uuid "abf3129f-11d5-4c5f-ba95-b269ee75fad5")
 		)
 		(instances
 			(project "OrangeCrab"
 				(path "/a8599e39-5ed9-4c4e-bc6d-5278922ba9b6/00000000-0000-0000-0000-00005d35d1f5"
 					(reference "C62")
+					(unit 1)
+				)
+				(path "/a8599e39-5ed9-4c4e-bc6d-5278922ba9b6/fd64e914-1e3a-41b6-9e8a-7e966a0a94a4"
+					(reference "C79")
 					(unit 1)
 				)
 			)
@@ -3659,12 +3747,16 @@
 			)
 		)
 		(pin "1"
-			(uuid "31e0530b-c581-4afc-8021-9f6f38ca5f6a")
+			(uuid "b84ac5c3-60a6-451f-9ce4-fd871c6218a3")
 		)
 		(instances
 			(project "OrangeCrab"
 				(path "/a8599e39-5ed9-4c4e-bc6d-5278922ba9b6/00000000-0000-0000-0000-00005d35d1f5"
 					(reference "#PWR?")
+					(unit 1)
+				)
+				(path "/a8599e39-5ed9-4c4e-bc6d-5278922ba9b6/fd64e914-1e3a-41b6-9e8a-7e966a0a94a4"
+					(reference "#PWR07")
 					(unit 1)
 				)
 			)
@@ -3760,15 +3852,19 @@
 			)
 		)
 		(pin "1"
-			(uuid "10d034a5-9485-4804-864c-6562d0e37202")
+			(uuid "d30e66d4-7eb4-43be-a2e2-06237dd0fa6d")
 		)
 		(pin "2"
-			(uuid "4931e776-5ce5-4ee5-98ff-fe036d5bc08e")
+			(uuid "4a46d1ec-445f-4a5a-aac5-da64a40164fa")
 		)
 		(instances
 			(project "OrangeCrab"
 				(path "/a8599e39-5ed9-4c4e-bc6d-5278922ba9b6/00000000-0000-0000-0000-00005d35d1f5"
 					(reference "C64")
+					(unit 1)
+				)
+				(path "/a8599e39-5ed9-4c4e-bc6d-5278922ba9b6/fd64e914-1e3a-41b6-9e8a-7e966a0a94a4"
+					(reference "C82")
 					(unit 1)
 				)
 			)
@@ -3864,15 +3960,19 @@
 			)
 		)
 		(pin "1"
-			(uuid "9ad2d617-fad1-413f-8abd-c4523d3f06ec")
+			(uuid "3a75e604-848a-491b-9a32-3b3145bc66b8")
 		)
 		(pin "2"
-			(uuid "d595ff71-1d0c-4c6f-85a5-896725eca827")
+			(uuid "d011fafa-ee25-4632-b60f-64cb56f95a35")
 		)
 		(instances
 			(project "OrangeCrab"
 				(path "/a8599e39-5ed9-4c4e-bc6d-5278922ba9b6/00000000-0000-0000-0000-00005d35d1f5"
 					(reference "C66")
+					(unit 1)
+				)
+				(path "/a8599e39-5ed9-4c4e-bc6d-5278922ba9b6/fd64e914-1e3a-41b6-9e8a-7e966a0a94a4"
+					(reference "C85")
 					(unit 1)
 				)
 			)
@@ -3931,12 +4031,16 @@
 			)
 		)
 		(pin "1"
-			(uuid "a7afd894-0110-413c-b02f-63179343f660")
+			(uuid "375daaca-cd1b-4c86-9ed5-bb23d082fff1")
 		)
 		(instances
 			(project "OrangeCrab"
 				(path "/a8599e39-5ed9-4c4e-bc6d-5278922ba9b6/00000000-0000-0000-0000-00005d35d1f5"
 					(reference "#PWR?")
+					(unit 1)
+				)
+				(path "/a8599e39-5ed9-4c4e-bc6d-5278922ba9b6/fd64e914-1e3a-41b6-9e8a-7e966a0a94a4"
+					(reference "#PWR010")
 					(unit 1)
 				)
 			)
@@ -4032,15 +4136,19 @@
 			)
 		)
 		(pin "1"
-			(uuid "2182e913-156a-443d-bed0-b809eca91d66")
+			(uuid "a694a6f8-a9ef-4923-a678-ebe0293e3061")
 		)
 		(pin "2"
-			(uuid "d7034591-40bc-4ea7-9db8-3e30e1dc5476")
+			(uuid "7af5b391-5906-4535-ab15-5f0ca5fffbc7")
 		)
 		(instances
 			(project "OrangeCrab"
 				(path "/a8599e39-5ed9-4c4e-bc6d-5278922ba9b6/00000000-0000-0000-0000-00005d35d1f5"
 					(reference "C68")
+					(unit 1)
+				)
+				(path "/a8599e39-5ed9-4c4e-bc6d-5278922ba9b6/fd64e914-1e3a-41b6-9e8a-7e966a0a94a4"
+					(reference "C88")
 					(unit 1)
 				)
 			)
@@ -4136,15 +4244,19 @@
 			)
 		)
 		(pin "1"
-			(uuid "ef8098ac-0334-4fc2-8da9-f1ddd5d85adb")
+			(uuid "29fb59c9-07eb-4d6b-a25b-3e34817cef39")
 		)
 		(pin "2"
-			(uuid "88e16fc1-3159-4629-b36d-b94b598f339c")
+			(uuid "48c2b7c1-1db9-4bf7-b97a-10d302cafcda")
 		)
 		(instances
 			(project "OrangeCrab"
 				(path "/a8599e39-5ed9-4c4e-bc6d-5278922ba9b6/00000000-0000-0000-0000-00005d35d1f5"
 					(reference "C63")
+					(unit 1)
+				)
+				(path "/a8599e39-5ed9-4c4e-bc6d-5278922ba9b6/fd64e914-1e3a-41b6-9e8a-7e966a0a94a4"
+					(reference "C80")
 					(unit 1)
 				)
 			)
@@ -4203,12 +4315,16 @@
 			)
 		)
 		(pin "1"
-			(uuid "7849685d-472f-4eed-b3b6-b524aa726fbe")
+			(uuid "7cb67b17-c7f1-4af5-8c8e-bd75cc0f40b6")
 		)
 		(instances
 			(project "OrangeCrab"
 				(path "/a8599e39-5ed9-4c4e-bc6d-5278922ba9b6/00000000-0000-0000-0000-00005d35d1f5"
 					(reference "#PWR?")
+					(unit 1)
+				)
+				(path "/a8599e39-5ed9-4c4e-bc6d-5278922ba9b6/fd64e914-1e3a-41b6-9e8a-7e966a0a94a4"
+					(reference "#PWR08")
 					(unit 1)
 				)
 			)
@@ -4304,15 +4420,19 @@
 			)
 		)
 		(pin "1"
-			(uuid "d82633ca-ef7a-448e-8988-b72bc2f6b1c4")
+			(uuid "f7ffb908-b724-4e6c-881a-ba5cf4f780ad")
 		)
 		(pin "2"
-			(uuid "b08c2336-ba53-4d4a-99fd-f0af56dba328")
+			(uuid "118fc512-7d58-4bb2-81f3-5ce106f16ba9")
 		)
 		(instances
 			(project "OrangeCrab"
 				(path "/a8599e39-5ed9-4c4e-bc6d-5278922ba9b6/00000000-0000-0000-0000-00005d35d1f5"
 					(reference "C65")
+					(unit 1)
+				)
+				(path "/a8599e39-5ed9-4c4e-bc6d-5278922ba9b6/fd64e914-1e3a-41b6-9e8a-7e966a0a94a4"
+					(reference "C83")
 					(unit 1)
 				)
 			)
@@ -4408,15 +4528,19 @@
 			)
 		)
 		(pin "1"
-			(uuid "1a1b7b83-9f95-4218-96e2-6a50a61ddc0a")
+			(uuid "51f83e1b-3b7c-43c2-8c1d-888df3948209")
 		)
 		(pin "2"
-			(uuid "56233b30-ed6c-4bd5-8950-7f5e6d63b99c")
+			(uuid "582d7c26-841a-497e-a1fc-c22c24311183")
 		)
 		(instances
 			(project "OrangeCrab"
 				(path "/a8599e39-5ed9-4c4e-bc6d-5278922ba9b6/00000000-0000-0000-0000-00005d35d1f5"
 					(reference "C67")
+					(unit 1)
+				)
+				(path "/a8599e39-5ed9-4c4e-bc6d-5278922ba9b6/fd64e914-1e3a-41b6-9e8a-7e966a0a94a4"
+					(reference "C86")
 					(unit 1)
 				)
 			)
@@ -4475,12 +4599,16 @@
 			)
 		)
 		(pin "1"
-			(uuid "a4cb4696-1299-4ee0-8f37-80c81174402b")
+			(uuid "50c44e7f-9b90-4801-a56d-950a9b4c7423")
 		)
 		(instances
 			(project "OrangeCrab"
 				(path "/a8599e39-5ed9-4c4e-bc6d-5278922ba9b6/00000000-0000-0000-0000-00005d35d1f5"
 					(reference "#PWR?")
+					(unit 1)
+				)
+				(path "/a8599e39-5ed9-4c4e-bc6d-5278922ba9b6/fd64e914-1e3a-41b6-9e8a-7e966a0a94a4"
+					(reference "#PWR011")
 					(unit 1)
 				)
 			)
@@ -4576,15 +4704,19 @@
 			)
 		)
 		(pin "1"
-			(uuid "f82bb4df-0d0f-4932-8fee-c417d6715ffe")
+			(uuid "5708aaff-3f50-40ed-b148-7d48b71075bc")
 		)
 		(pin "2"
-			(uuid "fa514d1b-6e7a-4ec3-bad6-b60ad8e9f83a")
+			(uuid "dda10d7f-17ae-4c2e-8c5a-36a2b3b60a4e")
 		)
 		(instances
 			(project "OrangeCrab"
 				(path "/a8599e39-5ed9-4c4e-bc6d-5278922ba9b6/00000000-0000-0000-0000-00005d35d1f5"
 					(reference "C69")
+					(unit 1)
+				)
+				(path "/a8599e39-5ed9-4c4e-bc6d-5278922ba9b6/fd64e914-1e3a-41b6-9e8a-7e966a0a94a4"
+					(reference "C89")
 					(unit 1)
 				)
 			)
@@ -4680,15 +4812,19 @@
 			)
 		)
 		(pin "1"
-			(uuid "d71a9b12-a980-4850-bd7e-d942966d5426")
+			(uuid "6de8e1f8-1c50-46ef-8658-f3d0572a3d5e")
 		)
 		(pin "2"
-			(uuid "fde51395-eed0-45a4-b643-ace85efc049a")
+			(uuid "1b62e9cd-b83f-47f7-86b3-4b0ecaf81a15")
 		)
 		(instances
 			(project "OrangeCrab"
 				(path "/a8599e39-5ed9-4c4e-bc6d-5278922ba9b6/00000000-0000-0000-0000-00005d35d1f5"
 					(reference "C74")
+					(unit 1)
+				)
+				(path "/a8599e39-5ed9-4c4e-bc6d-5278922ba9b6/fd64e914-1e3a-41b6-9e8a-7e966a0a94a4"
+					(reference "C90")
 					(unit 1)
 				)
 			)
@@ -4747,12 +4883,16 @@
 			)
 		)
 		(pin "1"
-			(uuid "56f77724-213b-4ccf-b570-8459526df0d8")
+			(uuid "03297542-897f-4dba-9693-fac197ca12bc")
 		)
 		(instances
 			(project "OrangeCrab"
 				(path "/a8599e39-5ed9-4c4e-bc6d-5278922ba9b6/00000000-0000-0000-0000-00005d35d1f5"
 					(reference "#PWR?")
+					(unit 1)
+				)
+				(path "/a8599e39-5ed9-4c4e-bc6d-5278922ba9b6/fd64e914-1e3a-41b6-9e8a-7e966a0a94a4"
+					(reference "#PWR012")
 					(unit 1)
 				)
 			)
@@ -4848,15 +4988,19 @@
 			)
 		)
 		(pin "1"
-			(uuid "01297254-a180-40db-bc89-58820c1b7931")
+			(uuid "b76018eb-309b-4671-8633-569e9ece19c6")
 		)
 		(pin "2"
-			(uuid "b3ccb248-16bd-4198-b5dc-498ca1549905")
+			(uuid "a7fd337b-53a4-41be-a7d0-b7be8e2abb65")
 		)
 		(instances
 			(project "OrangeCrab"
 				(path "/a8599e39-5ed9-4c4e-bc6d-5278922ba9b6/00000000-0000-0000-0000-00005d35d1f5"
 					(reference "C75")
+					(unit 1)
+				)
+				(path "/a8599e39-5ed9-4c4e-bc6d-5278922ba9b6/fd64e914-1e3a-41b6-9e8a-7e966a0a94a4"
+					(reference "C91")
 					(unit 1)
 				)
 			)

@@ -47,7 +47,7 @@
       "drc_warnings",
       "shapes"
     ],
-    "visible_layers": "00000000_00000000_0003ffff_80000000",
+    "visible_layers": "00000000_00000000_0003ffff_aaaaafff",
     "zone_display_mode": 0
   },
   "git": {

@@ -1159,6 +1159,48 @@
 			)
 		)
 	)
+	(sheet
+		(at 45.72 140.97)
+		(size 45.72 25.4)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0.0000)
+		)
+		(uuid "fd64e914-1e3a-41b6-9e8a-7e966a0a94a4")
+		(property "Sheetname" "96boards"
+			(at 45.72 140.2584 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "96boards.kicad_sch"
+			(at 45.72 166.9546 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project "OrangeCrab"
+				(path "/a8599e39-5ed9-4c4e-bc6d-5278922ba9b6"
+					(page "8")
+				)
+			)
+		)
+	)
 	(sheet_instances
 		(path "/"
 			(page "1")
