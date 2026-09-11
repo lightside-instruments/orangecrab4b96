@@ -11,4 +11,5 @@
   (lib (name "gkl_lattice")(type "Legacy")(uri "${KIPRJMOD}/../../lib/gkl/gkl_lattice.lib")(options "")(descr ""))
   (lib (name "gkl_power")(type "Legacy")(uri "${KIPRJMOD}/../../lib/gkl/gkl_power.lib")(options "")(descr ""))
   (lib (name "OrangeCrab-rescue")(type "KiCad")(uri "${KIPRJMOD}/OrangeCrab-rescue.kicad_sym")(options "")(descr ""))
+  (lib (name "lsi")(type "KiCad")(uri "${KIPRJMOD}/lsi.kicad_sym")(options "")(descr ""))
 )

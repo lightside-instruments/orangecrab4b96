@@ -1,3 +1,9 @@
+ecp5496boards (1.1) trixie; urgency=medium
+
+  * Connected power and i2c for minimimal proof of concept integration
+
+ -- Vladimir Vassilev <vladimir@lightside-instruments.com>  Fri, 11 Sep 2026 15:57:14 +0200
+
 ecp5496boards (1.0) trixie; urgency=medium
 
   * Initial placeholder in the 96boards formfactor with operational orangecrab
