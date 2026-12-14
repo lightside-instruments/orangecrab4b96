@@ -5567,6 +5567,28 @@
 			)
 		)
 	)
+	(global_label "TX0+"
+		(shape input)
+		(at 115.57 95.25 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.524 1.524)
+			)
+			(justify left)
+		)
+		(uuid "113173ed-b5a3-491e-8bc6-64780b751f4d")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 124.3098 95.1548 0)
+			(effects
+				(font
+					(size 1.524 1.524)
+				)
+				(justify left)
+				(hide yes)
+			)
+		)
+	)
 	(global_label "P48"
 		(shape bidirectional)
 		(at 322.58 138.43 180)
@@ -5895,9 +5917,9 @@
 			)
 		)
 	)
-	(global_label "TX0+"
+	(global_label "TX0-"
 		(shape input)
-		(at 115.57 95.25 0)
+		(at 115.57 97.79 0)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -5905,9 +5927,9 @@
 			)
 			(justify left)
 		)
-		(uuid "3e6d39ce-0002-4e35-98fe-929ffbb133af")
+		(uuid "34e8951f-32a8-448b-b675-453182ef4eb4")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 124.3098 95.1548 0)
+			(at 124.3098 97.6948 0)
 			(effects
 				(font
 					(size 1.524 1.524)
@@ -5930,28 +5952,6 @@
 		(uuid "4174ad40-509a-4d6d-9dc1-42f1c35408fb")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
 			(at 124.6726 51.9748 0)
-			(effects
-				(font
-					(size 1.524 1.524)
-				)
-				(justify left)
-				(hide yes)
-			)
-		)
-	)
-	(global_label "TX0-"
-		(shape input)
-		(at 115.57 97.79 0)
-		(fields_autoplaced yes)
-		(effects
-			(font
-				(size 1.524 1.524)
-			)
-			(justify left)
-		)
-		(uuid "46ac721c-d056-4d2b-93a1-2b6fd257794d")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 124.3098 97.6948 0)
 			(effects
 				(font
 					(size 1.524 1.524)

@@ -5,12 +5,9 @@
 	(uuid "7d05f5c8-891c-4798-9c29-403da2d4bc48")
 	(paper "A4")
 	(title_block
-		(title "Orange Crab")
-		(date "2020-11-01")
-		(rev "r0.2.1")
-		(company "Good Stuff Department")
+		(rev "r0.2.1+")
 		(comment 3 "Licensed under CERN OHL v.1.2")
-		(comment 4 "Designed by: Greg Davill")
+		(comment 4 "Originally designed by: Greg Davill")
 	)
 	(lib_symbols
 		(symbol "Connector:Conn_01x05_Male"
@@ -7465,7 +7462,7 @@
 		)
 		(uuid "f8577909-7da0-47a3-8bb9-1199203854c3")
 	)
-	(global_label "IO_1"
+	(global_label "TX0-"
 		(shape input)
 		(at 236.22 36.83 0)
 		(effects
@@ -7597,6 +7594,26 @@
 		(uuid "0ab579c1-245e-4332-ab46-6135ac3c0dbd")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
 			(at 236.22 41.91 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+	)
+	(global_label "IO_1"
+		(shape input)
+		(at 252.73 36.83 0)
+		(effects
+			(font
+				(size 1.524 1.524)
+			)
+			(justify left)
+		)
+		(uuid "0aeba52a-8b89-45b3-ae3d-7e0c1ba902cd")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 252.73 36.83 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -7745,6 +7762,26 @@
 			)
 		)
 	)
+	(global_label "IO_9"
+		(shape input)
+		(at 99.06 184.15 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "18e49ec4-29ba-4e4d-b4ed-9c82cc5c7b38")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 99.06 184.15 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+	)
 	(global_label "IO_A4"
 		(shape input)
 		(at 144.78 121.92 0)
@@ -7825,7 +7862,7 @@
 			)
 		)
 	)
-	(global_label "IO_10"
+	(global_label "RX0+"
 		(shape input)
 		(at 88.9 181.61 0)
 		(effects
@@ -7865,7 +7902,7 @@
 			)
 		)
 	)
-	(global_label "IO_9"
+	(global_label "RX0-"
 		(shape input)
 		(at 88.9 184.15 0)
 		(effects
@@ -8385,7 +8422,7 @@
 			)
 		)
 	)
-	(global_label "IO_0"
+	(global_label "TX0+"
 		(shape input)
 		(at 236.22 34.29 0)
 		(effects
@@ -8697,6 +8734,26 @@
 		(uuid "75bb8dc9-30bb-4044-babc-3559c66267dc")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
 			(at 50.8 100.33 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+	)
+	(global_label "IO_10"
+		(shape input)
+		(at 99.06 181.61 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "769b3200-984d-44ce-be40-6dfba900c468")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 99.06 181.61 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -10097,6 +10154,26 @@
 		(uuid "e8f2a8f6-b0cf-416d-b58e-14357f7fc3cb")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
 			(at 144.78 162.56 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+	)
+	(global_label "IO_0"
+		(shape input)
+		(at 252.73 34.29 0)
+		(effects
+			(font
+				(size 1.524 1.524)
+			)
+			(justify left)
+		)
+		(uuid "e928bab4-4652-4aed-bf7a-fb61cbdba61b")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 252.73 34.29 0)
 			(effects
 				(font
 					(size 1.27 1.27)

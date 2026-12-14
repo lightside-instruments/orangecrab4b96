@@ -1699,10 +1699,6 @@
 					(reference "C48")
 					(unit 1)
 				)
-				(path "/a8599e39-5ed9-4c4e-bc6d-5278922ba9b6/fd64e914-1e3a-41b6-9e8a-7e966a0a94a4"
-					(reference "C38")
-					(unit 1)
-				)
 			)
 		)
 	)
@@ -1715,7 +1711,7 @@
 		(on_board yes)
 		(dnp no)
 		(uuid "00000000-0000-0000-0000-00005d35d88e")
-		(property "Reference" "#PWR?"
+		(property "Reference" "#PWR0156"
 			(at 33.02 46.99 0)
 			(effects
 				(font
@@ -1764,11 +1760,7 @@
 		(instances
 			(project "OrangeCrab"
 				(path "/a8599e39-5ed9-4c4e-bc6d-5278922ba9b6/00000000-0000-0000-0000-00005d35d1f5"
-					(reference "#PWR?")
-					(unit 1)
-				)
-				(path "/a8599e39-5ed9-4c4e-bc6d-5278922ba9b6/fd64e914-1e3a-41b6-9e8a-7e966a0a94a4"
-					(reference "#PWR01")
+					(reference "#PWR0156")
 					(unit 1)
 				)
 			)
@@ -1875,10 +1867,6 @@
 					(reference "C50")
 					(unit 1)
 				)
-				(path "/a8599e39-5ed9-4c4e-bc6d-5278922ba9b6/fd64e914-1e3a-41b6-9e8a-7e966a0a94a4"
-					(reference "C40")
-					(unit 1)
-				)
 			)
 		)
 	)
@@ -1983,10 +1971,6 @@
 					(reference "C52")
 					(unit 1)
 				)
-				(path "/a8599e39-5ed9-4c4e-bc6d-5278922ba9b6/fd64e914-1e3a-41b6-9e8a-7e966a0a94a4"
-					(reference "C42")
-					(unit 1)
-				)
 			)
 		)
 	)
@@ -1999,7 +1983,7 @@
 		(on_board yes)
 		(dnp no)
 		(uuid "00000000-0000-0000-0000-00005d35ecd9")
-		(property "Reference" "#PWR?"
+		(property "Reference" "#PWR0164"
 			(at 54.61 46.99 0)
 			(effects
 				(font
@@ -2048,11 +2032,7 @@
 		(instances
 			(project "OrangeCrab"
 				(path "/a8599e39-5ed9-4c4e-bc6d-5278922ba9b6/00000000-0000-0000-0000-00005d35d1f5"
-					(reference "#PWR?")
-					(unit 1)
-				)
-				(path "/a8599e39-5ed9-4c4e-bc6d-5278922ba9b6/fd64e914-1e3a-41b6-9e8a-7e966a0a94a4"
-					(reference "#PWR03")
+					(reference "#PWR0164")
 					(unit 1)
 				)
 			)
@@ -2159,10 +2139,6 @@
 					(reference "C54")
 					(unit 1)
 				)
-				(path "/a8599e39-5ed9-4c4e-bc6d-5278922ba9b6/fd64e914-1e3a-41b6-9e8a-7e966a0a94a4"
-					(reference "C44")
-					(unit 1)
-				)
 			)
 		)
 	)
@@ -2267,10 +2243,6 @@
 					(reference "C56")
 					(unit 1)
 				)
-				(path "/a8599e39-5ed9-4c4e-bc6d-5278922ba9b6/fd64e914-1e3a-41b6-9e8a-7e966a0a94a4"
-					(reference "C72")
-					(unit 1)
-				)
 			)
 		)
 	)
@@ -2283,7 +2255,7 @@
 		(on_board yes)
 		(dnp no)
 		(uuid "00000000-0000-0000-0000-00005d360252")
-		(property "Reference" "#PWR?"
+		(property "Reference" "#PWR0179"
 			(at 76.2 46.99 0)
 			(effects
 				(font
@@ -2332,11 +2304,7 @@
 		(instances
 			(project "OrangeCrab"
 				(path "/a8599e39-5ed9-4c4e-bc6d-5278922ba9b6/00000000-0000-0000-0000-00005d35d1f5"
-					(reference "#PWR?")
-					(unit 1)
-				)
-				(path "/a8599e39-5ed9-4c4e-bc6d-5278922ba9b6/fd64e914-1e3a-41b6-9e8a-7e966a0a94a4"
-					(reference "#PWR05")
+					(reference "#PWR0179")
 					(unit 1)
 				)
 			)
@@ -2443,10 +2411,6 @@
 					(reference "C57")
 					(unit 1)
 				)
-				(path "/a8599e39-5ed9-4c4e-bc6d-5278922ba9b6/fd64e914-1e3a-41b6-9e8a-7e966a0a94a4"
-					(reference "C73")
-					(unit 1)
-				)
 			)
 		)
 	)
@@ -2551,10 +2515,6 @@
 					(reference "C58")
 					(unit 1)
 				)
-				(path "/a8599e39-5ed9-4c4e-bc6d-5278922ba9b6/fd64e914-1e3a-41b6-9e8a-7e966a0a94a4"
-					(reference "C78")
-					(unit 1)
-				)
 			)
 		)
 	)
@@ -2567,7 +2527,7 @@
 		(on_board yes)
 		(dnp no)
 		(uuid "00000000-0000-0000-0000-00005d36027b")
-		(property "Reference" "#PWR?"
+		(property "Reference" "#PWR0178"
 			(at 97.79 46.99 0)
 			(effects
 				(font
@@ -2616,11 +2576,7 @@
 		(instances
 			(project "OrangeCrab"
 				(path "/a8599e39-5ed9-4c4e-bc6d-5278922ba9b6/00000000-0000-0000-0000-00005d35d1f5"
-					(reference "#PWR?")
-					(unit 1)
-				)
-				(path "/a8599e39-5ed9-4c4e-bc6d-5278922ba9b6/fd64e914-1e3a-41b6-9e8a-7e966a0a94a4"
-					(reference "#PWR06")
+					(reference "#PWR0178")
 					(unit 1)
 				)
 			)
@@ -2727,10 +2683,6 @@
 					(reference "C59")
 					(unit 1)
 				)
-				(path "/a8599e39-5ed9-4c4e-bc6d-5278922ba9b6/fd64e914-1e3a-41b6-9e8a-7e966a0a94a4"
-					(reference "C81")
-					(unit 1)
-				)
 			)
 		)
 	)
@@ -2835,10 +2787,6 @@
 					(reference "C60")
 					(unit 1)
 				)
-				(path "/a8599e39-5ed9-4c4e-bc6d-5278922ba9b6/fd64e914-1e3a-41b6-9e8a-7e966a0a94a4"
-					(reference "C84")
-					(unit 1)
-				)
 			)
 		)
 	)
@@ -2851,7 +2799,7 @@
 		(on_board yes)
 		(dnp no)
 		(uuid "00000000-0000-0000-0000-00005d362a46")
-		(property "Reference" "#PWR?"
+		(property "Reference" "#PWR0177"
 			(at 118.11 46.99 0)
 			(effects
 				(font
@@ -2900,11 +2848,7 @@
 		(instances
 			(project "OrangeCrab"
 				(path "/a8599e39-5ed9-4c4e-bc6d-5278922ba9b6/00000000-0000-0000-0000-00005d35d1f5"
-					(reference "#PWR?")
-					(unit 1)
-				)
-				(path "/a8599e39-5ed9-4c4e-bc6d-5278922ba9b6/fd64e914-1e3a-41b6-9e8a-7e966a0a94a4"
-					(reference "#PWR09")
+					(reference "#PWR0177")
 					(unit 1)
 				)
 			)
@@ -3011,10 +2955,6 @@
 					(reference "C61")
 					(unit 1)
 				)
-				(path "/a8599e39-5ed9-4c4e-bc6d-5278922ba9b6/fd64e914-1e3a-41b6-9e8a-7e966a0a94a4"
-					(reference "C87")
-					(unit 1)
-				)
 			)
 		)
 	)
@@ -3119,10 +3059,6 @@
 					(reference "C49")
 					(unit 1)
 				)
-				(path "/a8599e39-5ed9-4c4e-bc6d-5278922ba9b6/fd64e914-1e3a-41b6-9e8a-7e966a0a94a4"
-					(reference "C39")
-					(unit 1)
-				)
 			)
 		)
 	)
@@ -3135,7 +3071,7 @@
 		(on_board yes)
 		(dnp no)
 		(uuid "00000000-0000-0000-0000-00005d36470a")
-		(property "Reference" "#PWR?"
+		(property "Reference" "#PWR0158"
 			(at 33.02 80.01 0)
 			(effects
 				(font
@@ -3184,11 +3120,7 @@
 		(instances
 			(project "OrangeCrab"
 				(path "/a8599e39-5ed9-4c4e-bc6d-5278922ba9b6/00000000-0000-0000-0000-00005d35d1f5"
-					(reference "#PWR?")
-					(unit 1)
-				)
-				(path "/a8599e39-5ed9-4c4e-bc6d-5278922ba9b6/fd64e914-1e3a-41b6-9e8a-7e966a0a94a4"
-					(reference "#PWR02")
+					(reference "#PWR0158")
 					(unit 1)
 				)
 			)
@@ -3295,10 +3227,6 @@
 					(reference "C51")
 					(unit 1)
 				)
-				(path "/a8599e39-5ed9-4c4e-bc6d-5278922ba9b6/fd64e914-1e3a-41b6-9e8a-7e966a0a94a4"
-					(reference "C41")
-					(unit 1)
-				)
 			)
 		)
 	)
@@ -3403,10 +3331,6 @@
 					(reference "C53")
 					(unit 1)
 				)
-				(path "/a8599e39-5ed9-4c4e-bc6d-5278922ba9b6/fd64e914-1e3a-41b6-9e8a-7e966a0a94a4"
-					(reference "C43")
-					(unit 1)
-				)
 			)
 		)
 	)
@@ -3419,7 +3343,7 @@
 		(on_board yes)
 		(dnp no)
 		(uuid "00000000-0000-0000-0000-00005d364733")
-		(property "Reference" "#PWR?"
+		(property "Reference" "#PWR0157"
 			(at 54.61 80.01 0)
 			(effects
 				(font
@@ -3468,11 +3392,7 @@
 		(instances
 			(project "OrangeCrab"
 				(path "/a8599e39-5ed9-4c4e-bc6d-5278922ba9b6/00000000-0000-0000-0000-00005d35d1f5"
-					(reference "#PWR?")
-					(unit 1)
-				)
-				(path "/a8599e39-5ed9-4c4e-bc6d-5278922ba9b6/fd64e914-1e3a-41b6-9e8a-7e966a0a94a4"
-					(reference "#PWR04")
+					(reference "#PWR0157")
 					(unit 1)
 				)
 			)
@@ -3579,10 +3499,6 @@
 					(reference "C55")
 					(unit 1)
 				)
-				(path "/a8599e39-5ed9-4c4e-bc6d-5278922ba9b6/fd64e914-1e3a-41b6-9e8a-7e966a0a94a4"
-					(reference "C45")
-					(unit 1)
-				)
 			)
 		)
 	)
@@ -3687,10 +3603,6 @@
 					(reference "C62")
 					(unit 1)
 				)
-				(path "/a8599e39-5ed9-4c4e-bc6d-5278922ba9b6/fd64e914-1e3a-41b6-9e8a-7e966a0a94a4"
-					(reference "C79")
-					(unit 1)
-				)
 			)
 		)
 	)
@@ -3703,7 +3615,7 @@
 		(on_board yes)
 		(dnp no)
 		(uuid "00000000-0000-0000-0000-00005d36be9a")
-		(property "Reference" "#PWR?"
+		(property "Reference" "#PWR0172"
 			(at 97.79 80.01 0)
 			(effects
 				(font
@@ -3752,11 +3664,7 @@
 		(instances
 			(project "OrangeCrab"
 				(path "/a8599e39-5ed9-4c4e-bc6d-5278922ba9b6/00000000-0000-0000-0000-00005d35d1f5"
-					(reference "#PWR?")
-					(unit 1)
-				)
-				(path "/a8599e39-5ed9-4c4e-bc6d-5278922ba9b6/fd64e914-1e3a-41b6-9e8a-7e966a0a94a4"
-					(reference "#PWR07")
+					(reference "#PWR0172")
 					(unit 1)
 				)
 			)
@@ -3863,10 +3771,6 @@
 					(reference "C64")
 					(unit 1)
 				)
-				(path "/a8599e39-5ed9-4c4e-bc6d-5278922ba9b6/fd64e914-1e3a-41b6-9e8a-7e966a0a94a4"
-					(reference "C82")
-					(unit 1)
-				)
 			)
 		)
 	)
@@ -3971,10 +3875,6 @@
 					(reference "C66")
 					(unit 1)
 				)
-				(path "/a8599e39-5ed9-4c4e-bc6d-5278922ba9b6/fd64e914-1e3a-41b6-9e8a-7e966a0a94a4"
-					(reference "C85")
-					(unit 1)
-				)
 			)
 		)
 	)
@@ -3987,7 +3887,7 @@
 		(on_board yes)
 		(dnp no)
 		(uuid "00000000-0000-0000-0000-00005d36bec3")
-		(property "Reference" "#PWR?"
+		(property "Reference" "#PWR0175"
 			(at 119.38 80.01 0)
 			(effects
 				(font
@@ -4036,11 +3936,7 @@
 		(instances
 			(project "OrangeCrab"
 				(path "/a8599e39-5ed9-4c4e-bc6d-5278922ba9b6/00000000-0000-0000-0000-00005d35d1f5"
-					(reference "#PWR?")
-					(unit 1)
-				)
-				(path "/a8599e39-5ed9-4c4e-bc6d-5278922ba9b6/fd64e914-1e3a-41b6-9e8a-7e966a0a94a4"
-					(reference "#PWR010")
+					(reference "#PWR0175")
 					(unit 1)
 				)
 			)
@@ -4147,10 +4043,6 @@
 					(reference "C68")
 					(unit 1)
 				)
-				(path "/a8599e39-5ed9-4c4e-bc6d-5278922ba9b6/fd64e914-1e3a-41b6-9e8a-7e966a0a94a4"
-					(reference "C88")
-					(unit 1)
-				)
 			)
 		)
 	)
@@ -4255,10 +4147,6 @@
 					(reference "C63")
 					(unit 1)
 				)
-				(path "/a8599e39-5ed9-4c4e-bc6d-5278922ba9b6/fd64e914-1e3a-41b6-9e8a-7e966a0a94a4"
-					(reference "C80")
-					(unit 1)
-				)
 			)
 		)
 	)
@@ -4271,7 +4159,7 @@
 		(on_board yes)
 		(dnp no)
 		(uuid "00000000-0000-0000-0000-00005d3707ff")
-		(property "Reference" "#PWR?"
+		(property "Reference" "#PWR0176"
 			(at 97.79 109.22 0)
 			(effects
 				(font
@@ -4320,11 +4208,7 @@
 		(instances
 			(project "OrangeCrab"
 				(path "/a8599e39-5ed9-4c4e-bc6d-5278922ba9b6/00000000-0000-0000-0000-00005d35d1f5"
-					(reference "#PWR?")
-					(unit 1)
-				)
-				(path "/a8599e39-5ed9-4c4e-bc6d-5278922ba9b6/fd64e914-1e3a-41b6-9e8a-7e966a0a94a4"
-					(reference "#PWR08")
+					(reference "#PWR0176")
 					(unit 1)
 				)
 			)
@@ -4431,10 +4315,6 @@
 					(reference "C65")
 					(unit 1)
 				)
-				(path "/a8599e39-5ed9-4c4e-bc6d-5278922ba9b6/fd64e914-1e3a-41b6-9e8a-7e966a0a94a4"
-					(reference "C83")
-					(unit 1)
-				)
 			)
 		)
 	)
@@ -4539,10 +4419,6 @@
 					(reference "C67")
 					(unit 1)
 				)
-				(path "/a8599e39-5ed9-4c4e-bc6d-5278922ba9b6/fd64e914-1e3a-41b6-9e8a-7e966a0a94a4"
-					(reference "C86")
-					(unit 1)
-				)
 			)
 		)
 	)
@@ -4555,7 +4431,7 @@
 		(on_board yes)
 		(dnp no)
 		(uuid "00000000-0000-0000-0000-00005d370828")
-		(property "Reference" "#PWR?"
+		(property "Reference" "#PWR0174"
 			(at 119.38 109.22 0)
 			(effects
 				(font
@@ -4604,11 +4480,7 @@
 		(instances
 			(project "OrangeCrab"
 				(path "/a8599e39-5ed9-4c4e-bc6d-5278922ba9b6/00000000-0000-0000-0000-00005d35d1f5"
-					(reference "#PWR?")
-					(unit 1)
-				)
-				(path "/a8599e39-5ed9-4c4e-bc6d-5278922ba9b6/fd64e914-1e3a-41b6-9e8a-7e966a0a94a4"
-					(reference "#PWR011")
+					(reference "#PWR0174")
 					(unit 1)
 				)
 			)
@@ -4715,10 +4587,6 @@
 					(reference "C69")
 					(unit 1)
 				)
-				(path "/a8599e39-5ed9-4c4e-bc6d-5278922ba9b6/fd64e914-1e3a-41b6-9e8a-7e966a0a94a4"
-					(reference "C89")
-					(unit 1)
-				)
 			)
 		)
 	)
@@ -4823,10 +4691,6 @@
 					(reference "C74")
 					(unit 1)
 				)
-				(path "/a8599e39-5ed9-4c4e-bc6d-5278922ba9b6/fd64e914-1e3a-41b6-9e8a-7e966a0a94a4"
-					(reference "C90")
-					(unit 1)
-				)
 			)
 		)
 	)
@@ -4839,7 +4703,7 @@
 		(on_board yes)
 		(dnp no)
 		(uuid "00000000-0000-0000-0000-00005d761cc8")
-		(property "Reference" "#PWR?"
+		(property "Reference" "#PWR0173"
 			(at 142.24 109.22 0)
 			(effects
 				(font
@@ -4888,11 +4752,7 @@
 		(instances
 			(project "OrangeCrab"
 				(path "/a8599e39-5ed9-4c4e-bc6d-5278922ba9b6/00000000-0000-0000-0000-00005d35d1f5"
-					(reference "#PWR?")
-					(unit 1)
-				)
-				(path "/a8599e39-5ed9-4c4e-bc6d-5278922ba9b6/fd64e914-1e3a-41b6-9e8a-7e966a0a94a4"
-					(reference "#PWR012")
+					(reference "#PWR0173")
 					(unit 1)
 				)
 			)
@@ -4997,10 +4857,6 @@
 			(project "OrangeCrab"
 				(path "/a8599e39-5ed9-4c4e-bc6d-5278922ba9b6/00000000-0000-0000-0000-00005d35d1f5"
 					(reference "C75")
-					(unit 1)
-				)
-				(path "/a8599e39-5ed9-4c4e-bc6d-5278922ba9b6/fd64e914-1e3a-41b6-9e8a-7e966a0a94a4"
-					(reference "C91")
 					(unit 1)
 				)
 			)

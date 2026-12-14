@@ -5487,8 +5487,8 @@
 			)
 		)
 	)
-	(global_label "IO_0"
-		(shape input)
+	(global_label "TX0+"
+		(shape output)
 		(at 220.98 129.54 180)
 		(effects
 			(font
@@ -6047,7 +6047,7 @@
 			)
 		)
 	)
-	(global_label "IO_9"
+	(global_label "RX0-"
 		(shape input)
 		(at 214.63 77.47 180)
 		(effects
@@ -6107,8 +6107,8 @@
 			)
 		)
 	)
-	(global_label "IO_1"
-		(shape input)
+	(global_label "TX0-"
+		(shape output)
 		(at 220.98 132.08 180)
 		(effects
 			(font
@@ -6547,7 +6547,7 @@
 			)
 		)
 	)
-	(global_label "IO_10"
+	(global_label "RX0+"
 		(shape input)
 		(at 214.63 74.93 180)
 		(effects
@@ -6802,7 +6802,7 @@
 		(on_board yes)
 		(dnp no)
 		(uuid "00000000-0000-0000-0000-00005d21ddf8")
-		(property "Reference" "#PWR?"
+		(property "Reference" "#PWR0140"
 			(at 210.82 144.78 0)
 			(effects
 				(font
@@ -6851,7 +6851,7 @@
 		(instances
 			(project "OrangeCrab"
 				(path "/a8599e39-5ed9-4c4e-bc6d-5278922ba9b6/00000000-0000-0000-0000-00005abc9a87"
-					(reference "#PWR?")
+					(reference "#PWR0140")
 					(unit 1)
 				)
 			)
@@ -7482,7 +7482,7 @@
 		(on_board yes)
 		(dnp no)
 		(uuid "00000000-0000-0000-0000-00005d4ddc98")
-		(property "Reference" "#PWR?"
+		(property "Reference" "#PWR0141"
 			(at 222.25 144.78 0)
 			(effects
 				(font
@@ -7531,7 +7531,7 @@
 		(instances
 			(project "OrangeCrab"
 				(path "/a8599e39-5ed9-4c4e-bc6d-5278922ba9b6/00000000-0000-0000-0000-00005abc9a87"
-					(reference "#PWR?")
+					(reference "#PWR0141")
 					(unit 1)
 				)
 			)
@@ -8167,7 +8167,7 @@
 		(on_board yes)
 		(dnp no)
 		(uuid "00000000-0000-0000-0000-00005d7ff781")
-		(property "Reference" "#PWR?"
+		(property "Reference" "#PWR0155"
 			(at 81.28 176.53 0)
 			(effects
 				(font
@@ -8216,7 +8216,7 @@
 		(instances
 			(project "OrangeCrab"
 				(path "/a8599e39-5ed9-4c4e-bc6d-5278922ba9b6/00000000-0000-0000-0000-00005abc9a87"
-					(reference "#PWR?")
+					(reference "#PWR0155")
 					(unit 1)
 				)
 			)
@@ -8336,7 +8336,7 @@
 		(on_board yes)
 		(dnp no)
 		(uuid "00000000-0000-0000-0000-00005d81735e")
-		(property "Reference" "#PWR?"
+		(property "Reference" "#PWR0154"
 			(at 104.14 184.15 0)
 			(effects
 				(font
@@ -8385,7 +8385,7 @@
 		(instances
 			(project "OrangeCrab"
 				(path "/a8599e39-5ed9-4c4e-bc6d-5278922ba9b6/00000000-0000-0000-0000-00005abc9a87"
-					(reference "#PWR?")
+					(reference "#PWR0154")
 					(unit 1)
 				)
 			)
@@ -8755,7 +8755,7 @@
 		(on_board yes)
 		(dnp no)
 		(uuid "00000000-0000-0000-0000-00005dee5f12")
-		(property "Reference" "#PWR?"
+		(property "Reference" "#PWR0149"
 			(at 166.37 152.4 0)
 			(effects
 				(font
@@ -8804,7 +8804,7 @@
 		(instances
 			(project "OrangeCrab"
 				(path "/a8599e39-5ed9-4c4e-bc6d-5278922ba9b6/00000000-0000-0000-0000-00005abc9a87"
-					(reference "#PWR?")
+					(reference "#PWR0149")
 					(unit 1)
 				)
 			)
@@ -8819,7 +8819,7 @@
 		(on_board yes)
 		(dnp no)
 		(uuid "00000000-0000-0000-0000-00005df03dd6")
-		(property "Reference" "#PWR?"
+		(property "Reference" "#PWR0148"
 			(at 151.13 157.48 0)
 			(effects
 				(font
@@ -8868,7 +8868,7 @@
 		(instances
 			(project "OrangeCrab"
 				(path "/a8599e39-5ed9-4c4e-bc6d-5278922ba9b6/00000000-0000-0000-0000-00005abc9a87"
-					(reference "#PWR?")
+					(reference "#PWR0148")
 					(unit 1)
 				)
 			)
@@ -8987,7 +8987,7 @@
 		(on_board yes)
 		(dnp no)
 		(uuid "00000000-0000-0000-0000-00005df6fb27")
-		(property "Reference" "#PWR?"
+		(property "Reference" "#PWR0142"
 			(at 119.38 125.73 0)
 			(effects
 				(font
@@ -9036,7 +9036,7 @@
 		(instances
 			(project "OrangeCrab"
 				(path "/a8599e39-5ed9-4c4e-bc6d-5278922ba9b6/00000000-0000-0000-0000-00005abc9a87"
-					(reference "#PWR?")
+					(reference "#PWR0142")
 					(unit 1)
 				)
 			)
@@ -9051,7 +9051,7 @@
 		(on_board yes)
 		(dnp no)
 		(uuid "00000000-0000-0000-0000-00005df6fed6")
-		(property "Reference" "#PWR?"
+		(property "Reference" "#PWR0144"
 			(at 97.79 137.16 0)
 			(effects
 				(font
@@ -9100,7 +9100,7 @@
 		(instances
 			(project "OrangeCrab"
 				(path "/a8599e39-5ed9-4c4e-bc6d-5278922ba9b6/00000000-0000-0000-0000-00005abc9a87"
-					(reference "#PWR?")
+					(reference "#PWR0144")
 					(unit 1)
 				)
 			)
@@ -9219,7 +9219,7 @@
 		(on_board yes)
 		(dnp no)
 		(uuid "00000000-0000-0000-0000-00005e33390c")
-		(property "Reference" "#PWR?"
+		(property "Reference" "#PWR0152"
 			(at 173.99 163.83 0)
 			(effects
 				(font
@@ -9268,7 +9268,7 @@
 		(instances
 			(project "OrangeCrab"
 				(path "/a8599e39-5ed9-4c4e-bc6d-5278922ba9b6/00000000-0000-0000-0000-00005abc9a87"
-					(reference "#PWR?")
+					(reference "#PWR0152")
 					(unit 1)
 				)
 			)
@@ -9644,7 +9644,7 @@
 		(on_board yes)
 		(dnp no)
 		(uuid "00000000-0000-0000-0000-00005e3ef12c")
-		(property "Reference" "#PWR?"
+		(property "Reference" "#PWR0153"
 			(at 156.21 85.09 0)
 			(effects
 				(font
@@ -9693,7 +9693,7 @@
 		(instances
 			(project "OrangeCrab"
 				(path "/a8599e39-5ed9-4c4e-bc6d-5278922ba9b6/00000000-0000-0000-0000-00005abc9a87"
-					(reference "#PWR?")
+					(reference "#PWR0153")
 					(unit 1)
 				)
 			)

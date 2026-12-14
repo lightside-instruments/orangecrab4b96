@@ -1,3 +1,9 @@
+ecp5496boards (1.2) trixie; urgency=medium
+
+  * Connected TX0 (IO_0,IO_1) and RX0(IO_10, IO_9) differential pairs to feather pins
+
+ -- Vladimir Vassilev <vladimir@lightside-instruments.com>  Mon, 14 Sep 2026 12:11:38 +0200
+
 ecp5496boards (1.1) trixie; urgency=medium
 
   * Connected power and i2c for minimimal proof of concept integration
