@@ -1,0 +1,10 @@
+(kicad_sch
+	(version 20250114)
+	(generator "eeschema")
+	(generator_version "9.0")
+	(uuid "9fceafd9-5a7a-4efa-b6ef-65d05a7c86b1")
+	(paper "A4")
+	(title_block (title "OrangeCrab to Raspberry Pi mappings"))
+	(lib_symbols)
+	(embedded_fonts no)
+)

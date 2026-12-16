@@ -1,3 +1,12 @@
+orangecrab4pi (1.2) trixie; urgency=medium
+
+  * Adapt the OrangeCrab ECP5 design to the Raspberry Pi Zero form factor.
+  * Route Feather buses and Spark GPIO to the Raspberry Pi header.
+  * Route A0–A5 and AREF to the PMOD and extend the ground and 3.3 V planes.
+  * Mark the carrier with the release version and Lightside logo.
+
+ -- Vladimir Vassilev <vladimir@lightside-instruments.com>  Tue, 15 Dec 2026 14:34:23 +0100
+
 ecp5496boards (1.2) trixie; urgency=medium
 
   * Connected TX0 (IO_0,IO_1) and RX0(IO_10, IO_9) differential pairs to feather pins

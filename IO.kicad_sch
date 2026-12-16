@@ -5357,43 +5357,47 @@
 		)
 		(uuid "fe068395-f588-42e5-b67b-d3910a965030")
 	)
-	(label "AREF"
+	(hierarchical_label "AREF"
+		(shape passive)
 		(at 218.44 101.6 180)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
-			(justify right bottom)
+			(justify right)
 		)
 		(uuid "07789968-5918-419b-83b7-5990274c3918")
 	)
-	(label "A3"
+	(hierarchical_label "A3"
+		(shape passive)
 		(at 218.44 114.3 180)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
-			(justify right bottom)
+			(justify right)
 		)
 		(uuid "167cb67c-43c3-47cb-aad1-cfa00855b95c")
 	)
-	(label "A0"
+	(hierarchical_label "A0"
+		(shape passive)
 		(at 218.44 106.68 180)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
-			(justify right bottom)
+			(justify right)
 		)
 		(uuid "1a618bbd-75ae-444b-846d-0cf6513e6394")
 	)
-	(label "A4"
+	(hierarchical_label "A4"
+		(shape passive)
 		(at 218.44 116.84 180)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
-			(justify right bottom)
+			(justify right)
 		)
 		(uuid "28007202-e05c-4187-a6b3-2433c2431090")
 	)
@@ -5427,13 +5431,14 @@
 		)
 		(uuid "67b17dea-ae81-4f7b-8a7d-08b881ee7fa5")
 	)
-	(label "A5"
+	(hierarchical_label "A5"
+		(shape passive)
 		(at 218.44 119.38 180)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
-			(justify right bottom)
+			(justify right)
 		)
 		(uuid "7cc23262-11d2-4d76-b0b4-1da9bde2bb96")
 	)
@@ -5447,23 +5452,25 @@
 		)
 		(uuid "a50402e6-c90b-42b8-8415-c0eaceebc3f9")
 	)
-	(label "A2"
+	(hierarchical_label "A2"
+		(shape passive)
 		(at 218.44 111.76 180)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
-			(justify right bottom)
+			(justify right)
 		)
 		(uuid "dc188717-4791-4c3d-961a-fba405f32e73")
 	)
-	(label "A1"
+	(hierarchical_label "A1"
+		(shape passive)
 		(at 218.44 109.22 180)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
-			(justify right bottom)
+			(justify right)
 		)
 		(uuid "e9b42781-8d1c-4c10-a945-a8a076c786c7")
 	)
@@ -6593,7 +6600,7 @@
 				)
 			)
 		)
-		(property "Footprint" "gkl_conn:Feather_PinHeader_1x16"
+		(property "Footprint" "Connector_PinHeader_2.54mm:PinHeader_1x16_P2.54mm_Vertical"
 			(at 229.87 114.3 0)
 			(effects
 				(font
@@ -6713,7 +6720,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" "gkl_conn:Feather_PinHeader_1x12"
+		(property "Footprint" "Connector_PinHeader_2.54mm:PinHeader_1x12_P2.54mm_Vertical"
 			(at 223.52 72.39 0)
 			(effects
 				(font

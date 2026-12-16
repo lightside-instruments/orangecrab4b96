@@ -1,13 +1,17 @@
-# ecp5496boards
+# orangecrab4pi
 
-This 96boards compatible ECP5 board is based on an the OrangeCrab OSHWA approved design: [AU000015](https://certification.oshwa.org/au000015.html)
-[OrangeCrab Web site](https://orangecrab-fpga.github.io/orangecrab-hardware/)
+An ECP5 board in the Raspberry Pi Zero form factor, based on
+[OrangeCrab r0.2.1](https://orangecrab-fpga.github.io/orangecrab-hardware/)
+([OSHWA AU000015](https://certification.oshwa.org/au000015.html)) and
+ecp5496boards 1.2.
 
----
+The Raspberry Pi header exposes I2C, SPI, UART, and GPIO driven by FPGA
+gateware. See the [connector mapping](documentation/connector-mapping.svg).
 
-## What is it?
-There aren't many OSHW ECP5 96boards compatible boards available. The simplest way to design one seemed to be to take the OrangeCrab design and instantiate it in the 96boards form factor and then removing the components that are not relevant.
+The analog PMOD header exposes A0–A3 on pins 1–4, A4 and A5 on pins 7 and 8,
+and AREF on pin 9. Pin 10 is unconnected. Pins 5 and 11 are ground,
+and pins 6 and 12 supply 3.3 V.
 
 ## Licence
 
- * Hardware in this repository is licensed under CERN OHL v1.2
+Hardware is licensed under CERN OHL v1.2.
